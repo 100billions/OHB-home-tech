@@ -157,7 +157,7 @@ var lastStepY=window.scrollY;
 window.addEventListener('scroll',function(){
 var y=window.scrollY;
 if(y>lastStepY+15 && step<10){step++;lastStepY=y;}
-else if(y<lastStepY-15 && step>0){step--;lastStepY=y;}
+else if(y<lastStepY-5 && step>0){step--;lastStepY=y;}
 else if(y===0){step=0;lastStepY=0;}
 var alpha=1-(step*0.1);
 header.style.backgroundColor='rgba(247,244,237,'+alpha+')';
