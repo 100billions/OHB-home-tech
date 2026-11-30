@@ -154,6 +154,7 @@ list[i].classList.add("show");
 var header=document.getElementById('site-header');
 var step=0;
 var lastStepY=window.scrollY;
+var lastY=window.scrollY;
 window.addEventListener('scroll',function(){
 var y=window.scrollY;
 if(y>lastStepY+4 && step<10){step++;lastStepY=y;}
@@ -161,6 +162,9 @@ else if(y<lastStepY-4 && step>0){step--;lastStepY=y;}
 else if(y===0){step=0;lastStepY=0;}
 var alpha=1-(step*0.1);
 header.style.backgroundColor='rgba(247,244,237,'+alpha+')';
+if(y>50 && y>lastY){header.style.transform='translateY(-100%)';}
+else if(y<lastY){header.style.transform='translateY(0)';}
+lastY=y;
 },{passive:true});
 })();
   </script>
