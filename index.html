@@ -22,6 +22,10 @@ nav.desktop{display:none;gap:28px;font-size:14px;font-weight:600}
 .btn-search{width:40px;height:40px;border:none;background:transparent;border-radius:0;display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
 .btn-search::before{content:"";width:16px;height:16px;border:2px solid #000;border-radius:50%;display:block;margin-top:-4px;margin-left:-4px}
 .btn-search::after{content:"";width:10px;height:2px;background:#000;position:absolute;right:8px;bottom:9px;transform:rotate(45deg);border-radius:2px}
+ .search-wrap{position:relative;display:flex;align-items:center;justify-content:flex-end}
+.search-pill{width:0;opacity:0;height:40px;border:none;outline:none;background:#FFFDF8;border-radius:999px;padding:0 44px 0 16px;font-family:Manrope,system-ui,sans-serif;font-size:14px;transition:width .25s ease,opacity .25s ease;box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.search-pill.open{width:210px;opacity:1}
+.search-wrap .btn-search{position:absolute;right:8px;top:50%;transform:translateY(-50%)} 
 /* LINE 30 - MOBILE MENU */
 .mobile-menu{display:none;border-top:1px solid rgba(0,0,0,.1);padding:12px 16px 20px}
 .mobile-menu.open{display:block}
