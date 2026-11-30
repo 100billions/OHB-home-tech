@@ -162,7 +162,7 @@ else if(y<lastStepY-4 && step>0){step--;lastStepY=y;}
 else if(y===0){step=0;lastStepY=0;}
 var alpha=1-(step*0.1);
 header.style.backgroundColor='rgba(247,244,237,'+alpha+')';
-if(y>800 && y>lastY){header.style.transform='translateY(-100%)';}
+if(y>400 && y>lastY){header.style.transform='translateY(-100%)';}
 else if(y<lastY){header.style.transform='translateY(0)';}
 lastY=y;
 },{passive:true});
