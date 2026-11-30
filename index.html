@@ -129,4 +129,19 @@ list[i].classList.add("show");
 },6000);
 })();
 </script>
+  <script>
+(function(){
+var header=document.getElementById('site-header');
+var step=0;
+var lastStepY=window.scrollY;
+window.addEventListener('scroll',function(){
+var y=window.scrollY;
+if(y>lastStepY+40 && step<10){step++;lastStepY=y;}
+else if(y<lastStepY-40 && step>0){step--;lastStepY=y;}
+else if(y===0){step=0;lastStepY=0;}
+var alpha=1-(step*0.1);
+header.style.backgroundColor='rgba(247,244,237,'+alpha+')';
+},{passive:true});
+})();
+  </script>
 </body></html>
