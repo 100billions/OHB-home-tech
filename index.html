@@ -148,4 +148,18 @@ header.style.backgroundColor='rgba(247,244,237,'+alpha+')';
 },{passive:true});
 })();
   </script>
+ <script>
+(function(){
+var btn=document.querySelector('.search-wrap .btn-search');
+var pill=document.querySelector('.search-pill');
+if(!btn||!pill){return;}
+btn.addEventListener('click',function(){
+pill.classList.add('open');
+pill.focus();
+});
+pill.addEventListener('blur',function(){
+if(pill.value===''){pill.classList.remove('open');}
+});
+})();
+ </script>
 </body></html>
