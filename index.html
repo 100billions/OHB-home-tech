@@ -19,7 +19,9 @@ header{position:sticky;top:0;z-index:40;background:#F7F4ED;border-bottom:1px sol
 nav.desktop{display:none;gap:28px;font-size:14px;font-weight:600}
 @media(min-width:900px){nav.desktop{display:flex}}
 .btn-shop{background:#0A0A0A;color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;font-weight:800}
-.btn-search{width:40px;height:40px;border:1px solid rgba(0,0,0,.15);background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer}
+.btn-search{width:40px;height:40px;border:1px solid rgba(0,0,0,.15);background:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative}
+.btn-search::before{content:"";width:16px;height:16px;border:3px solid #000;border-radius:50%;display:block;margin-top:-4px;margin-left:-4px}
+.btn-search::after{content:"";width:10px;height:3px;background:#000;position:absolute;right:8px;bottom:9px;transform:rotate(45deg);border-radius:2px}
 /* LINE 30 - MOBILE MENU */
 .mobile-menu{display:none;border-top:1px solid rgba(0,0,0,.1);padding:12px 16px 20px}
 .mobile-menu.open{display:block}
@@ -75,7 +77,7 @@ footer a{color:#EAD9A9;font-weight:700}
 <body>
 <div class="topbar">Free delivery on orders over R500 &nbsp;•&nbsp; WhatsApp us to order</div>
 <!-- LINE 15 - HEADER -->
-<header><div class="header-inner">
+<div style="display:flex;align-items:center;gap:10px"><button class="btn-search" aria-label="Search"></button></div>
 <a href="#home" class="logo" style="display:flex;align-items:center;gap:10px;"><img src="logo.png" alt="OHB Home Tech" style="height:91px;width:auto;display:block;"></a>
 <div style="display:flex;align-items:center;gap:10px"><button class="btn-search" aria-label="Search"[STRIPPED 12 bytes]"20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="10" cy="10" r="7" stroke="#000" stroke-width="3"/><line x1="15" y1="15" x2="21" y2="21" stroke="#000" stroke-width="3" stroke-linecap="round"/></svg></button></div>
 </div>
